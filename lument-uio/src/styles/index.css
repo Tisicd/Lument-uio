@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 🌍 Reset base */
+html,
+body,
+#root {
+  height: 100%;
+}
+
+/* 🎬 Fondo global */
+body {
+  @apply bg-background text-foreground antialiased;
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+/* 🔥 Scroll suave */
+html {
+  scroll-behavior: smooth;
+}
+
+/* 🎯 Scrollbar minimalista */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0A0A0A;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2A2A2A;
+  border-radius: 9999px;
+}
+
+/* 🧩 Componentes reutilizables */
+@layer components {
+
+  .container-custom {
+    @apply max-w-6xl mx-auto px-4;
+  }
+
+  .cta-button {
+    @apply bg-cta text-white px-6 py-3 rounded-2xl font-semibold shadow-cta transition hover:bg-cta-hover hover:scale-105;
+  }
+
+  .section-title {
+    @apply text-title font-bold mb-4;
+  }
+
+  .card {
+    @apply bg-secondary border border-border rounded-2xl p-4 shadow-glow;
+  }
+}
+
+/* ⚡ Utilities extra */
+@layer utilities {
+
+  .text-gradient {
+    background: linear-gradient(90deg, #fff, #aaa);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+}
