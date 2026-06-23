@@ -50,13 +50,13 @@ export const Footer = () => {
       {/* Separador */}
       <div className="mt-8 mx-auto w-24 h-px bg-white/10" />
 
-      {/* Firma ARGNIX (discreta) */}
+      {/* Firma TZIWU (discreta) */}
       <div className="mt-6">
         <a
           href="/"
           className="text-sm font-black tracking-tighter transition hover:opacity-80"
         >
-          <span className="text-white">ARGNIX</span>
+          <span className="text-white">TZIWU</span>
           <span className="text-[#F5C542]">.</span>
         </a>
 
